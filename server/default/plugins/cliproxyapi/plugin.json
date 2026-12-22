@@ -1,0 +1,9 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "cliproxyapi",
+  "version": "0.1.0",
+  "title": "CLIProxyAPI",
+  "description": "Model provider for CLIProxyAPI: enter a base URL and API key to fetch and refresh its model list.",
+  "icon": "key",
+  "requires": ["pi.providers", "pi.auth", "pi.secrets"]
+}

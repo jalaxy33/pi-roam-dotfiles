@@ -1,0 +1,7 @@
+{
+  "providers": {
+    "deepseek": {
+      "apiKey": "$DEEPSEEK_API_KEY"
+    }
+  }
+}
