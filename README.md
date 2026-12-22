@@ -24,4 +24,10 @@ Personal Pi Roam configuration tracked in Git: server settings, model providers,
 
    </details>
 
+3. (Optional) Create a shortcut symlink (personal preference):
+
+   ```sh
+   ln -s $HOME/.config/pi $HOME/.pi-roam
+   ```
+
 Provider API keys are referenced through environment variables (`DEEPSEEK_API_KEY`, `CLIPROXYAPI_API_KEY`), not stored in this repository.
