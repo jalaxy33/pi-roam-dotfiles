@@ -24,7 +24,16 @@ Personal Pi Roam configuration tracked in Git: server settings, model providers,
 
    </details>
 
-3. (Optional) Create a shortcut symlink (personal preference):
+3. Install [Web tools](server/default/plugins/web/README.md) before starting Pi Roam:
+
+   ```sh
+   npm --prefix "$HOME/.config/pi/server/default/plugins/web" install \
+     --omit=dev --legacy-peer-deps --ignore-scripts --no-package-lock
+   ```
+
+   Search defaults to Firecrawl (`FIRECRAWL_API_KEY`), page reading to Local. In **Global settings → Agent tools → Web tools → Providers**, choose the services independently. AnySearch and Jina Reader work without keys. On fake-IP networks, choose a hosted page reader. Local PDF extraction needs Poppler's `pdftotext`.
+
+4. (Optional) Create a shortcut symlink (personal preference):
 
    ```sh
    ln -s $HOME/.config/pi $HOME/.pi-roam

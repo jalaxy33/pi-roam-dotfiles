@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "web",
+	"version": "0.2.0",
+	"title": "Web tools",
+	"description": "Search the public web and read web pages, with separate switches for each workspace.",
+	"icon": "public",
+	"requires": ["pi.harness"]
+}

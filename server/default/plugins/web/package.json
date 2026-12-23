@@ -1,0 +1,29 @@
+{
+	"name": "pi-roam-web",
+	"version": "0.2.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./contract": "./contract.ts",
+		"./contract.server": "./contract.server.ts"
+	},
+	"scripts": {
+		"check": "tsc -p . && pi-roam plugin check .",
+		"test": "node --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\""
+	},
+	"dependencies": {
+		"ipaddr.js": "2.5.0",
+		"isomorphic-git": "1.45.16",
+		"memfs": "4.80.1",
+		"node-html-parser": "9.0.22",
+		"request-filtering-agent": "3.3.2"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0",
+		"@types/node": "22.19.19",
+		"typescript": "6.0.3"
+	}
+}
